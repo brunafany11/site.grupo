@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La'Receita | Sugestões fit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho: logo em cima do nome -->
+  <header class="topo">
+    <div class="logo" aria-hidden="true">🥗</div>
+    <h1>La'Receita</h1>
+    <p>Escolha o que você tem e o que não pode comer. A gente sugere o prato.</p>
+  </header>
+
+  <main class="conteudo">
+
+    <!-- Filtros -->
+    <form id="filtros" class="painel">
+      <fieldset>
+        <legend>Restrições</legend>
+        <div id="restricoes" class="opcoes"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Refeição</legend>
+        <select id="refeicao">
+          <option value="">Todas</option>
+          <option value="cafe">Café da manhã</option>
+          <option value="principal">Almoço ou jantar</option>
+          <option value="lanche">Lanche</option>
+        </select>
+      </fieldset>
+
+      <!-- Os grupos de ingredientes são criados pelo JavaScript -->
+      <div id="ingredientes"></div>
+
+      <button type="reset" class="botao">Limpar filtros</button>
+    </form>
+
+    <!-- Resultados -->
+    <section>
+      <p id="contador" aria-live="polite"></p>
+      <div id="receitas" class="grade"></div>
+    </section>
+  </main>
+
+  <!-- Janela com os detalhes da receita -->
+  <dialog id="detalhes">
+    <h2 id="d-nome"></h2>
+    <h3>Ingredientes</h3>
+    <ul id="d-ingredientes"></ul>
+    <h3>Modo de preparo</h3>
+    <p id="d-preparo"></p>
+    <form method="dialog"><button class="botao">Fechar</button></form>
+  </dialog>
+
+  <footer>
+    Sugestões de exemplo. Em caso de alergia ou restrição médica, confira os rótulos e procure um nutricionista.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
